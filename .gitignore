@@ -1,0 +1,16 @@
+# Local files
+local_only/
+
+# Delay data: too large for GitHub and not used in this project
+indian_railways_delays.csv
+
+# Python and Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Editor and system files
+.vscode/
+.DS_Store
+Thumbs.db
